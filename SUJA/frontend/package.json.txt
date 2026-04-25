@@ -1,0 +1,65 @@
+{
+  "name": "suja-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.2.15",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "@supabase/supabase-js": "2.45.4",
+    "@supabase/ssr": "0.5.1"
+  },
+  "devDependencies": {
+    "@types/node": "20.16.10",
+    "@types/react": "18.3.11",
+    "@types/react-dom": "18.3.0",
+    "typescript": "5.6.2",
+    "tailwindcss": "3.4.13",
+    "postcss": "8.4.47",
+    "autoprefixer": "10.4.20",
+    "eslint": "8.57.1",
+    "eslint-config-next": "14.2.15"
+  }
+}
+Install it:
+
+cd frontend
+npm install
+📄 File 2: suja/backend/requirements.txt
+Where it goes: suja/backend/requirements.txt What it does: Python deps — FastAPI, Supabase client, boto3 (for R2), Anthropic, OpenAI, Celery/Redis.
+
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-dotenv==1.0.1
+pydantic==2.9.2
+pydantic-settings==2.5.2
+httpx==0.27.2
+python-multipart==0.0.9
+
+# Supabase
+supabase==2.8.1
+gotrue==2.9.1
+postgrest==0.17.1
+
+# AWS S3 / Cloudflare R2
+boto3==1.35.30
+
+# AI
+anthropic==0.40.0
+openai==1.51.2
+
+# Background jobs
+celery==5.4.0
+redis==5.1.1
+
+# Auth
+PyJWT==2.9.0
+
+# Utilities
+tenacity==9.0.0
